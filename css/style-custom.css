@@ -1,0 +1,108 @@
+/* =========================================================
+   Ajustes personalizados | Dr. Arturo Aragón
+   Menú lateral y panel desplegable
+========================================================= */
+
+/* Estado cerrado: barra lateral negra + iconos blancos */
+.secondary-helper,
+.secondary-links,
+.secondary-links .links,
+.secondary-links .links a {
+	background-color: #0e0d0b !important;
+}
+
+.secondary-links .links a {
+	border-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+.secondary-links .links a em,
+.secondary-links .links a em:before,
+.secondary-links .links a em:after {
+	color: #ffffff !important;
+}
+
+/* Estado abierto: barra lateral blanca + iconos negros */
+body.panel-abierto .secondary-helper,
+body.panel-abierto .secondary-links,
+body.panel-abierto .secondary-links .links,
+body.panel-abierto .secondary-links .links a {
+	background-color: #ffffff !important;
+}
+
+body.panel-abierto .secondary-links .links a {
+	border-color: rgba(14, 13, 11, 0.25) !important;
+}
+
+body.panel-abierto .secondary-links .links a em,
+body.panel-abierto .secondary-links .links a em:before,
+body.panel-abierto .secondary-links .links a em:after {
+	color: #0e0d0b !important;
+}
+
+/* Panel grande abierto: fondo negro sin borrar la imagen de fondo */
+body.panel-abierto .secondary {
+	background-color: #0e0d0b !important;
+	color: #ffffff !important;
+}
+
+/* Mantener capas internas transparentes para que la imagen decorativa siga visible */
+body.panel-abierto .secondary .panels,
+body.panel-abierto .secondary .panel {
+	background-color: transparent !important;
+}
+
+/* Textos y enlaces del panel en blanco */
+body.panel-abierto .secondary .list-description,
+body.panel-abierto .secondary nav,
+body.panel-abierto .secondary ul,
+body.panel-abierto .secondary li,
+body.panel-abierto .secondary a,
+body.panel-abierto .secondary #panel-menu a,
+body.panel-abierto .secondary #panel-search .ajax-results li a {
+	color: #ffffff !important;
+}
+
+/* Líneas divisorias del panel en blanco tenue */
+body.panel-abierto .secondary .panel .list-description,
+body.panel-abierto .secondary .mobile-menu,
+body.panel-abierto .secondary #panel-search .ajax-results li.view-all {
+	border-color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Estado activo/subrayado dentro del menú */
+body.panel-abierto .secondary #panel-menu .chapter-menu li.current-menu-parent > a,
+body.panel-abierto .secondary #panel-menu .chapter-menu li.current-menu-item a {
+	color: #ffffff !important;
+}
+
+body.panel-abierto .secondary #panel-menu .chapter-menu li.current-menu-parent > a:after,
+body.panel-abierto .secondary #panel-menu .chapter-menu li.current-menu-item:after {
+	background-color: #ffffff !important;
+}
+
+/* Hover dentro del panel */
+body.panel-abierto .secondary a:hover,
+.no-touch body.panel-abierto .secondary #panel-menu .chapter-menu li a:hover {
+	color: #d8b98a !important;
+}
+
+/* Buscador dentro del panel */
+body.panel-abierto .secondary .searchform input[type="text"] {
+	color: #ffffff !important;
+	border-bottom-color: #ffffff !important;
+}
+
+body.panel-abierto .secondary .searchform input[type="submit"],
+body.panel-abierto .secondary .searchform span.icon-search {
+	color: #ffffff !important;
+}
+
+body.panel-abierto .secondary .searchform input[type="text"]::placeholder {
+	color: rgba(255, 255, 255, 0.55) !important;
+}
+
+/* Asegurar que imágenes del panel/fondo sigan visibles */
+body.panel-abierto .secondary img {
+	position: relative;
+	z-index: 2;
+}

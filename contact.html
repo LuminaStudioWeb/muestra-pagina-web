@@ -1,0 +1,184 @@
+<!doctype html>
+<html class="no-js">
+<head>
+	<meta charset="utf-8">
+	<title>Contacto | Dr. Arturo Aragón</title>
+	<meta name="viewport" content="width=device-width">
+
+	<meta name="description" content="Contacto y retroalimentación sobre el manual para médicos del Dr. Arturo Aragón.">
+	<meta name="keywords" content="Dr. Arturo Aragón, contacto, libro médico, práctica privada, recursos para médicos">
+
+	<link rel="shortcut icon" href="favicon.png">
+	<link href="https://fonts.googleapis.com/css?family=Questrial" rel="stylesheet" type="text/css">
+	<link href="css/style.css" rel="stylesheet" type="text/css">
+	<link href="css/style-custom.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+	<div class="main">
+
+		<div id="header">
+			<div class="inner">
+				<div class="table-layout">
+ 
+					<header id="logo" class="table-cell">
+						<h1 class="site-title text"><a href="index.html" rel="home" tabindex="1">Arturo Aragón<span>_</span></a></h1>
+						<p class="site-description">Manual para la práctica médica privada</p>
+					</header>
+
+					<nav id="site-menu" class="table-cell menu-separators">
+						<ul>
+							<li><a href="index.html">Bienvenida</a></li><li class="current-menu-item">
+							<a href="contact.html">Contacto</a></li>
+						</ul>
+					</nav>
+
+				</div>
+
+			</div>
+
+			<div class="sep-sections"><div class="sep"></div></div>
+
+		</div>
+
+		<main id="content">
+			<div class="inner">
+
+				<h2 class="title">Contacto y retroalimentación</h2>
+
+				<div class="grid-container">
+					<div class="col grid8">
+						<form id="contact_form" action="sendmail.php" method="post">
+							<p>Tu retroalimentación es muy importante. Si ya leíste el libro, tienes alguna duda sobre los recursos descargables o deseas compartir tu experiencia, siéntete con la confianza de escribir.</p>
+							<p>Personalmente revisaré tus comentarios con entusiasmo, especialmente aquellos que puedan ayudar a mejorar futuras ediciones, aclarar dudas o enriquecer este proyecto.</p>
+
+							<div class="message"><div id="contact_alert" class="alert notice"></div></div>
+
+							<div class="col grid6">
+								<label for="name" class="sr-only">Nombre:</label>
+								<input type="text" name="name" id="name" placeholder="Nombre&hellip;" required>
+							</div>
+
+							<div class="col grid6 omega">
+								<label for="email" class="sr-only">Correo electrónico:</label>
+								<input type="email" name="email" id="email" placeholder="Correo electrónico&hellip;" required>
+							</div>
+
+							<div class="clear"></div>
+
+							<label for="message" class="sr-only">Mensaje:</label>
+							<textarea name="message" id="message" cols="30" rows="7" placeholder="Escribe tu mensaje, duda o retroalimentación&hellip;" required></textarea>
+
+							<input type="submit" value="Enviar mensaje">
+						</form>
+					</div>
+					<div class="col grid4 omega">
+						<div class="thumb">
+							<div class="photo bordered-shadow">
+								<a href="index.html"><img src="img/sample-book.png" width="586" height="854" alt="Libro del Dr. Arturo Aragón"></a>
+							</div>
+							<h5>Sobre el libro</h5>
+							<p>Un manual para médicos que desean estructurar, ordenar y hacer más eficiente el funcionamiento de su consultorio privado.</p>
+							<p class="small no-bottom"><a href="index.html#compra" class="button filled">Comprar libro</a></p>
+							<p class="small no-bottom"><a href="index.html#recursos" class="button">Ver recursos</a></p>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</main>
+
+		<footer id="footer">
+			<div class="sep-sections"><div class="sep"></div></div>
+			<div class="inner clearfix">
+				<p><a href="#" class="social-link icon-facebook"></a> <a href="#" class="social-link icon-twitter"></a> <a href="#" class="social-link icon-googleplus"></a></p>
+				<p>También puedes escribir directamente a: <a href="mailto:correo@ejemplo.com">correo@ejemplo.com</a></p>
+				<p>&copy; 2026 Dr. Arturo Aragón. Todos los derechos reservados.</p>
+			</div>
+		</footer>
+
+	</div>
+
+	<div class="secondary-links">
+		<div class="links">
+			<a href="#panel-menu" class="toggle-menu" title="Ver secciones" tabindex="2"><em class="icon-menu"></em><em class="icon-close"></em></a>
+			<a href="#panel-search" class="toggle-search" title="Buscar" tabindex="2"><em class="icon-search"></em><em class="icon-close"></em></a>
+		</div>
+	</div>
+
+	<div class="secondary">
+		<div class="panels">
+
+			<div id="panel-menu" class="panel">
+
+				<nav class="mobile-menu">
+					<span class="list-description">Menú principal:</span>
+				</nav>
+
+				<nav class="chapter-menu">
+					<span class="list-description">Secciones:</span>
+					<ul>
+						<li><a href="index.html#header">Bienvenida</a></li>
+						<li><a href="index.html#libro">Sobre el libro</a></li>
+						<li><a href="index.html#recursos">Recursos</a></li>
+						<li><a href="index.html#compra">Comprar libro</a></li>
+						<li><a href="contact.html">Contacto</a></li>
+					</ul>
+				</nav>
+
+			</div>
+
+			<div id="panel-search" class="panel">
+				<span class="list-description">Buscar:</span>
+				<form method="get" class="searchform ajax" action="search.html" data-ajax-action="img/sample-search-results.php">
+					<div class="fields">
+						<input type="text" name="s" autocomplete="off" placeholder="Escribe una palabra clave&hellip;">
+						<input type="submit" value="">
+						<span class="icon-search"></span>
+					</div>
+					<ul class="ajax-results"></ul>
+				</form>
+			</div>
+
+		</div>
+	</div>
+
+	<div class="secondary-helper"></div>
+
+	<a href="#header" class="go-to-top" title="Volver arriba"><em class="icon-arrow-up"></em></a>
+
+	<script type="text/javascript" src="js/jquery.min.js"></script>
+	<script type="text/javascript" src="js/jquery.form.min.js"></script>
+	<script type="text/javascript">
+		jQuery('#contact_form').ajaxForm({
+			target: '#contact_alert'
+		});
+	</script>
+	<script type="text/javascript" src="js/site.js"></script>
+
+<script type="text/javascript">
+	jQuery(document).ready(function($) {
+		var secondary = document.querySelector('.secondary');
+
+		function sincronizarPanel() {
+			$('body').toggleClass('panel-abierto', $('.secondary').hasClass('open'));
+		}
+
+		sincronizarPanel();
+
+		$('.toggle-menu, .toggle-search, .secondary a').on('click', function() {
+			setTimeout(sincronizarPanel, 80);
+			setTimeout(sincronizarPanel, 250);
+		});
+
+		$(window).on('hashchange resize', function() {
+			setTimeout(sincronizarPanel, 80);
+		});
+
+		if (secondary && window.MutationObserver) {
+			var observer = new MutationObserver(sincronizarPanel);
+			observer.observe(secondary, { attributes: true, attributeFilter: ['class'] });
+		}
+	});
+</script>
+</body>
+</html>
